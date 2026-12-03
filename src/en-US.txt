@@ -221,6 +221,8 @@ tsdoc
 Ungreedy
 unmarshalling
 unselectable
+upskill
+upskilling
 userland
 userspace
 vals
