@@ -1,5 +1,7 @@
 # Dictionary
 
+<!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
+
 Dictionary files containing allowed spellings, used by the [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) extension in Visual Studio Code.
 
 To use the dictionary files, add the following VS Code settings:
