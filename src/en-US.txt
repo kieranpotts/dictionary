@@ -63,6 +63,7 @@ difftool
 difftools
 distros
 docblocks
+Dockerfiles
 docstrings
 dogfooded
 dotfile
