@@ -30,6 +30,7 @@ browserslist
 Bursty
 camelcase
 chatbots
+chatops
 chokepoint
 chsh
 codebases
