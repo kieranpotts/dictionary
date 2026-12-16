@@ -108,6 +108,7 @@ inclusivity
 jshell
 keychain
 knowledgebase
+knowledgeworkers
 Laravel
 lazygit
 lcov
