@@ -102,6 +102,7 @@ hateoas
 headlessly
 headspace
 homepage
+hyperscale
 idempotently
 IIFE
 inclusivity
